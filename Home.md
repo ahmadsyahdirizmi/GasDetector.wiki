@@ -14,4 +14,19 @@ Masalah yang sering terjadi di WC umum adalah sulitnya mengetahui kebersihan dan
 
 
 ## Rumusan Masalah
-asdaasda
+1. *Bagaimana sistem berbasis IoT dapat mendeteksi dan memantau tingkat gas amonia di WC umum secara real-time menggunakan sensor MQ-135?*
+2. *Apa saja parameter dan ambang batas yang harus ditetapkan untuk menentukan kapan WC membutuhkan pembersihan berdasarkan tingkat gas amonia yang terdeteksi?*
+3. *Bagaimana data dari sensor MQ-135 dapat dikumpulkan, diproses, dan dianalisis untuk memberikan notifikasi otomatis kepada petugas kebersihan?*
+4. *Apa saja komponen dan perangkat lunak yang dibutuhkan untuk mengintegrasikan sensor MQ-135 dengan platform IoT yang akan mengelola dan menyimpan data?*
+5. *Bagaimana cara memastikan sistem notifikasi berjalan efektif dan dapat diandalkan sehingga petugas kebersihan menerima pemberitahuan tepat waktu saat tingkat amonia mencapai ambang batas?*
+6. *Apa langkah-langkah pengujian dan kalibrasi yang diperlukan untuk memastikan akurasi dan keandalan sistem dalam berbagai kondisi penggunaan di WC umum?*
+7. *Bagaimana solusi ini dapat diimplementasikan dan dikembangkan lebih lanjut untuk meningkatkan efisiensi pemantauan kebersihan WC di berbagai fasilitas umum?*
+
+## Solusi yang Diberikan
+Rancangan sistem ini melibatkan sensor MQ-135 yang dipasang di WC untuk mendeteksi gas amonia. Data yang dikumpulkan oleh sensor akan dibaca oleh mikrokontroler ESP32 dan dikirimkan melalui Wi-Fi ke platform IoT. Di sana, data disimpan dan dianalisis. Ketika konsentrasi amonia melebihi ambang batas yang ditetapkan, sistem akan mengirim notifikasi kepada petugas kebersihan melalui SMS atau push notification. Dengan demikian, petugas dapat merespons dengan cepat untuk menjaga kebersihan WC.
+
+## Rancangan Sistem
+Rancangan sistem alat pendeteksi kebersihan WC menggunakan IoT dengan sensor MQ-135 mencakup beberapa langkah. Pertama, sensor MQ-135 dipilih dan ditempatkan di titik strategis dalam WC untuk mendeteksi gas amonia. Sensor ini dihubungkan ke mikrokontroler ESP32, yang akan membaca dan mengirim data ke cloud melalui konektivitas Wi-Fi. Platform IoT seperti ThingsBoard, atau Blynk digunakan untuk menyimpan dan menganalisis data, dengan ambang batas konsentrasi amonia ditetapkan (misalnya, 25 ppm) untuk memicu notifikasi. Sistem ini kemudian mengirimkan notifikasi otomatis kepada petugas kebersihan melalui Telegram saat ambang batas terlampaui. Untuk memastikan keakuratan dan keandalan, dilakukan pengujian dan kalibrasi sensor. Implementasi awal di beberapa WC umum akan dievaluasi untuk pengembangan lebih lanjut, dengan tujuan meningkatkan efisiensi dan efektivitas pemantauan kebersihan WC serta kenyamanan pengguna.
+
+## *Uniqueness*
+Keunikan sistem ini adalah kombinasi sensor MQ-135 yang khusus deteksi amonia dengan teknologi IoT, memberikan deteksi yang akurat dan notifikasi otomatis untuk respons cepat.
