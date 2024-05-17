@@ -29,4 +29,8 @@ Rancangan sistem ini melibatkan sensor MQ-135 yang dipasang di WC untuk mendetek
 Rancangan sistem alat pendeteksi kebersihan WC menggunakan IoT dengan sensor MQ-135 mencakup beberapa langkah. Pertama, sensor MQ-135 dipilih dan ditempatkan di titik strategis dalam WC untuk mendeteksi gas amonia. Sensor ini dihubungkan ke mikrokontroler ESP32, yang akan membaca dan mengirim data ke cloud melalui konektivitas Wi-Fi. Platform IoT seperti ThingsBoard, atau Blynk digunakan untuk menyimpan dan menganalisis data, dengan ambang batas konsentrasi amonia ditetapkan (misalnya, 25 ppm) untuk memicu notifikasi. Sistem ini kemudian mengirimkan notifikasi otomatis kepada petugas kebersihan melalui Telegram saat ambang batas terlampaui. Untuk memastikan keakuratan dan keandalan, dilakukan pengujian dan kalibrasi sensor. Implementasi awal di beberapa WC umum akan dievaluasi untuk pengembangan lebih lanjut, dengan tujuan meningkatkan efisiensi dan efektivitas pemantauan kebersihan WC serta kenyamanan pengguna.
 
 ## *Uniqueness*
-Keunikan sistem ini adalah kombinasi sensor MQ-135 yang khusus deteksi amonia dengan teknologi IoT, memberikan deteksi yang akurat dan notifikasi otomatis untuk respons cepat.
+1. Deteksi Khusus: Sensor MQ-135 khusus untuk amonia, memastikan akurasi pemantauan.
+2. Konektivitas IoT: Integrasi IoT memungkinkan pemantauan dan analisis data real-time.
+3. Notifikasi Otomatis: Fitur notifikasi otomatis menginformasikan petugas kebersihan saat amonia melebihi ambang batas.
+4. Efisiensi dan Responsif: Meningkatkan efisiensi dan responsivitas pengelolaan kebersihan WC.
+5. Kesehatan dan Kenyamanan: Meningkatkan kesehatan dan kenyamanan pengguna dengan lingkungan yang lebih bersih.
